@@ -4,8 +4,6 @@ Adds more missions to the original Beat Saber campaign. The new missions continu
 
 No extra menus, buttons or separate game modes. Just more campaign.
 
-**Status:** The mod builds and passes its PC tests, but still needs more testing on an actual Quest headset. Version 1.1.2 showed the new missions, but they couldn't be accessed because of a progression issue. Several updates have been made since then, including new branches, difficulty adjustments and barriers, but these changes haven't been tested on a headset yet.
-
 ## Details
 
 - **Game:** Beat Saber 1.45.3 on Quest.
