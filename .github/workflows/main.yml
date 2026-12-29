@@ -1,0 +1,60 @@
+name: Build
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  QPM_VERSION: 1.5.9
+  QPM_SHA256: 6cf88062f5999b68cacd012fe9640271b845b5da79f2a9f48e69257f7faae2c8
+  NDK_VERSION: r29
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install QPM, the Android NDK and Ninja
+        run: |
+          tools="$RUNNER_TEMP/tools"
+          mkdir -p "$tools/bin"
+          fetch() { curl -sSfL --retry 4 --retry-all-errors -o "$1" "$2"; }
+
+          fetch "$tools/ndk.zip" "https://dl.google.com/android/repository/android-ndk-$NDK_VERSION-linux.zip" & ndk=$!
+          fetch "$tools/qpm.zip" "https://github.com/QuestPackageManager/QPM.CLI/releases/download/v$QPM_VERSION/qpm-linux-x64.zip"
+          echo "$QPM_SHA256  $tools/qpm.zip" | sha256sum -c
+          unzip -q "$tools/qpm.zip" -d "$tools/bin"
+          chmod +x "$tools/bin/qpm"
+          command -v ninja || { sudo apt-get update -q && sudo apt-get install -yq ninja-build; }
+          wait "$ndk"
+          unzip -q "$tools/ndk.zip" -d "$tools"
+          rm "$tools"/*.zip
+
+          echo "$tools/bin" >> "$GITHUB_PATH"
+          echo "ANDROID_NDK_HOME=$tools/android-ndk-$NDK_VERSION" >> "$GITHUB_ENV"
+
+      - name: Test, build and package
+        run: ./scripts/package.sh
+
+      - name: Upload the mod
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: CampaignExtended.qmod
+          archive: false
+          if-no-files-found: error
+
+      - name: Upload the library with debug symbols
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: debug-symbols
+          path: build/debug/
+          if-no-files-found: error
