@@ -1,775 +1,856 @@
 {
   "levels": [
     {
-      "id": "origins-expert", "song": "Origins", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 50}],
+      "id": "angel-voices-hard", "song": "AngelVoices", "difficulty": "Hard",
+      "objectives": [{"type": "combo", "min": 75}],
       "x": 0
     },
     {
-      "id": "escape-expert", "song": "Escape", "difficulty": "Expert",
+      "id": "balearic-pumping-hard", "song": "BalearicPumping", "difficulty": "Hard",
       "objectives": [{"type": "misses", "max": 35}],
       "x": 0.6
     },
     {
-      "id": "country-rounds-one-saber-expert", "song": "CountryRounds", "difficulty": "Expert", "characteristic": "OneSaber",
-      "objectives": [{"type": "combo", "min": 50}],
+      "id": "beat-saber-expert", "song": "BeatSaber", "difficulty": "Expert",
+      "objectives": [{"type": "combo", "min": 20}],
       "x": 0.7
     },
     {
-      "id": "full-charge-expert", "song": "FullCharge", "difficulty": "Expert",
-      "objectives": [{"type": "score", "min": 260000}],
+      "id": "fit-beat-hard", "song": "FitBeat", "difficulty": "Hard",
+      "objectives": [{"type": "score", "min": 125000}],
       "x": 0.55
     },
     {
-      "id": "breezer-one-saber-expert", "song": "Breezer", "difficulty": "Expert", "characteristic": "OneSaber",
+      "id": "legend-expert-faster-song", "song": "Legend", "difficulty": "Expert",
       "branch": true,
-      "objectives": [{"type": "combo", "min": 30}],
+      "objectives": [{"type": "combo", "min": 20}],
+      "modifiers": ["fasterSong"],
       "x": -0.55
     },
     {
-      "id": "beat-saber-expert-disappearing-arrows", "song": "BeatSaber", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 25}],
+      "id": "untamed-hard", "song": "Untamed", "difficulty": "Hard",
+      "objectives": [{"type": "misses", "max": 60}],
+      "x": 0.55
+    },
+    {
+      "id": "into-the-dream-hard-disappearing-arrows", "song": "IntoTheDream", "difficulty": "Hard",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 55}],
       "modifiers": ["disappearingArrows"],
+      "x": -0.55
+    },
+    {
+      "id": "i-wanna-be-a-machine-hard", "song": "IWannaBeAMachine", "difficulty": "Hard",
+      "barrier": true,
+      "objectives": [{"type": "combo", "min": 60}],
+      "x": -0.7
+    },
+    {
+      "id": "spooky-beat-hard", "song": "SpookyBeat", "difficulty": "Hard",
+      "objectives": [{"type": "misses", "max": 45}],
+      "x": -0.4
+    },
+    {
+      "id": "world-wide-web-hard", "song": "WorldWideWeb", "difficulty": "Hard",
+      "objectives": [{"type": "combo", "min": 45}],
+      "x": -0.55
+    },
+    {
+      "id": "lift-off-hard-strict-angles", "song": "LiftOff", "difficulty": "Hard",
+      "branch": true, "deadEnd": true,
+      "objectives": [{"type": "misses", "max": 55}],
+      "modifiers": ["strictAngles"],
       "x": 0.55
     },
     {
-      "id": "i-need-you-no-arrows-expert", "song": "INeedYou", "difficulty": "Expert", "characteristic": "NoArrows",
+      "id": "escape-expert", "song": "Escape", "difficulty": "Expert",
+      "objectives": [{"type": "combo", "min": 30}],
+      "x": 0.7
+    },
+    {
+      "id": "burning-sands-hard", "song": "BurningSands", "difficulty": "Hard",
+      "objectives": [{"type": "misses", "max": 70}],
+      "x": 0
+    },
+    {
+      "id": "commercial-pumping-no-arrows-expert", "song": "CommercialPumping", "difficulty": "Expert", "characteristic": "NoArrows",
+      "objectives": [{"type": "misses", "max": 45}],
+      "x": 0.55
+    },
+    {
+      "id": "heavy-weight-hard-faster-song", "song": "HeavyWeight", "difficulty": "Hard",
       "branch": true,
-      "objectives": [{"type": "misses", "max": 35}],
+      "objectives": [{"type": "misses", "max": 70}],
+      "modifiers": ["fasterSong"],
       "x": -0.55
+    },
+    {
+      "id": "crab-rave-hard", "song": "CrabRave", "difficulty": "Hard",
+      "objectives": [{"type": "score", "min": 215000}],
+      "x": 0.55
+    },
+    {
+      "id": "reason-for-living-hard-small-cubes", "song": "ReasonForLiving", "difficulty": "Hard",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 60}],
+      "modifiers": ["smallCubes"],
+      "x": -0.55
+    },
+    {
+      "id": "pop-stars-expert", "song": "PopStars", "difficulty": "Expert",
+      "objectives": [{"type": "combo", "min": 60}],
+      "x": 0.55
+    },
+    {
+      "id": "unlimited-power-hard-faster-song", "song": "UnlimitedPower", "difficulty": "Hard",
+      "branch": true,
+      "objectives": [{"type": "combo", "min": 25}],
+      "modifiers": ["fasterSong"],
+      "x": -0.55
+    },
+    {
+      "id": "100-bills-expert", "song": "100Bills", "difficulty": "Expert",
+      "objectives": [{"type": "badCuts", "max": 30}, {"type": "misses", "max": 45}],
+      "x": -0.2
+    },
+    {
+      "id": "firestarter-hard", "song": "Firestarter", "difficulty": "Hard",
+      "objectives": [{"type": "badCuts", "max": 40}, {"type": "misses", "max": 70}],
+      "x": 0.5
     },
     {
       "id": "rum-n-bass-no-arrows-expert", "song": "RumNBass", "difficulty": "Expert", "characteristic": "NoArrows",
       "barrier": true,
-      "objectives": [{"type": "combo", "min": 60}],
-      "x": -0.7
+      "objectives": [{"type": "misses", "max": 60}],
+      "x": -0.55
     },
     {
-      "id": "into-the-dream-expert", "song": "IntoTheDream", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 65}],
-      "x": -0.4
+      "id": "i-need-you-expert-strict-angles", "song": "INeedYou", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "combo", "min": 35}],
+      "modifiers": ["strictAngles"],
+      "x": 0.55
     },
     {
-      "id": "legend-expert-faster-song", "song": "Legend", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 30}],
+      "id": "the-master-hard", "song": "TheMaster", "difficulty": "Hard",
+      "objectives": [{"type": "combo", "min": 55}],
+      "x": -0.55
+    },
+    {
+      "id": "origins-hard-faster-song", "song": "Origins", "difficulty": "Hard",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 40}],
       "modifiers": ["fasterSong"],
-      "x": -0.55
-    },
-    {
-      "id": "turn-me-on-expert-disappearing-arrows", "song": "TurnMeOn", "difficulty": "Expert",
-      "branch": true, "deadEnd": true,
-      "objectives": [{"type": "misses", "max": 30}],
-      "modifiers": ["disappearingArrows"],
       "x": 0.55
     },
     {
-      "id": "ludicrous-plus-one-saber-expert", "song": "LudicrousPlus", "difficulty": "Expert", "characteristic": "OneSaber",
-      "objectives": [{"type": "combo", "min": 40}],
-      "x": 0.7
-    },
-    {
-      "id": "lvl-insane-expert", "song": "LvlInsane", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 30}],
-      "x": 0
-    },
-    {
-      "id": "give-a-little-love-expert-disappearing-arrows", "song": "GiveALittleLove", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 55}],
-      "modifiers": ["disappearingArrows"],
-      "x": 0.55
-    },
-    {
-      "id": "country-rounds-no-arrows-expert-faster-song", "song": "CountryRounds", "difficulty": "Expert", "characteristic": "NoArrows",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 45}],
-      "modifiers": ["fasterSong"],
-      "x": -0.55
-    },
-    {
-      "id": "crab-rave-expert", "song": "CrabRave", "difficulty": "Expert",
-      "objectives": [{"type": "score", "min": 295000}],
-      "x": 0.55
-    },
-    {
-      "id": "pop-stars-one-saber-expert", "song": "PopStars", "difficulty": "Expert", "characteristic": "OneSaber",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 45}],
-      "x": -0.55
-    },
-    {
-      "id": "breezer-expert-plus", "song": "Breezer", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "combo", "min": 60}],
-      "x": 0.55
-    },
-    {
-      "id": "angel-voices-one-saber-expert", "song": "AngelVoices", "difficulty": "Expert", "characteristic": "OneSaber",
-      "branch": true,
-      "objectives": [{"type": "combo", "min": 120}],
-      "x": -0.55
-    },
-    {
-      "id": "turn-me-on-one-saber-expert", "song": "TurnMeOn", "difficulty": "Expert", "characteristic": "OneSaber",
-      "objectives": [{"type": "badCuts", "max": 20}, {"type": "misses", "max": 25}],
-      "x": -0.2
-    },
-    {
-      "id": "spooky-beat-expert", "song": "SpookyBeat", "difficulty": "Expert",
-      "objectives": [{"type": "badCuts", "max": 30}, {"type": "misses", "max": 45}],
-      "x": 0.5
-    },
-    {
-      "id": "pop-stars-expert-faster-song", "song": "PopStars", "difficulty": "Expert",
-      "barrier": true,
-      "objectives": [{"type": "misses", "max": 55}],
-      "modifiers": ["fasterSong"],
-      "x": -0.55
-    },
-    {
-      "id": "immortal-expert-small-cubes", "song": "Immortal", "difficulty": "Expert",
-      "branch": true,
-      "objectives": [{"type": "combo", "min": 70}],
-      "modifiers": ["smallCubes"],
-      "x": 0.55
-    },
-    {
-      "id": "balearic-pumping-expert-faster-song", "song": "BalearicPumping", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 40}],
-      "modifiers": ["fasterSong"],
-      "x": -0.55
-    },
-    {
-      "id": "crab-rave-expert-disappearing-arrows", "song": "CrabRave", "difficulty": "Expert",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 50}],
-      "modifiers": ["disappearingArrows"],
-      "x": 0.55
-    },
-    {
-      "id": "heavy-weight-expert", "song": "HeavyWeight", "difficulty": "Expert",
-      "objectives": [{"type": "score", "min": 505000}],
+      "id": "turn-me-on-expert", "song": "TurnMeOn", "difficulty": "Expert",
+      "objectives": [{"type": "score", "min": 145000}],
       "x": -0.3
     },
     {
-      "id": "elixia-no-arrows-expert-faster-song", "song": "Elixia", "difficulty": "Expert", "characteristic": "NoArrows",
-      "objectives": [{"type": "misses", "max": 40}],
-      "modifiers": ["fasterSong"],
+      "id": "fit-beat-expert", "song": "FitBeat", "difficulty": "Expert",
+      "objectives": [{"type": "misses", "max": 45}],
       "x": -0.7
     },
     {
-      "id": "immortal-expert-faster-song", "song": "Immortal", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 70}],
-      "modifiers": ["fasterSong"],
+      "id": "dollar-seventy-eight-hard", "song": "DollarSeventyEight", "difficulty": "Hard",
+      "objectives": [{"type": "combo", "min": 55}],
       "x": 0.55
     },
     {
-      "id": "rum-n-bass-expert-pro-mode", "song": "RumNBass", "difficulty": "Expert",
+      "id": "lvl-insane-expert-strict-angles", "song": "LvlInsane", "difficulty": "Expert",
       "branch": true, "deadEnd": true,
-      "objectives": [{"type": "misses", "max": 50}],
-      "modifiers": ["proMode"],
+      "objectives": [{"type": "misses", "max": 35}],
+      "modifiers": ["strictAngles"],
       "x": -0.55
     },
     {
-      "id": "reason-for-living-expert-plus", "song": "ReasonForLiving", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "misses", "max": 70}],
+      "id": "country-rounds-expert", "song": "CountryRounds", "difficulty": "Expert",
+      "objectives": [{"type": "misses", "max": 55}],
       "x": 0.1
     },
     {
-      "id": "commercial-pumping-expert", "song": "CommercialPumping", "difficulty": "Expert",
-      "objectives": [{"type": "badCuts", "max": 25}],
+      "id": "breezer-expert", "song": "Breezer", "difficulty": "Expert",
+      "objectives": [{"type": "badCuts", "max": 20}],
       "x": 0.7
     },
     {
-      "id": "one-hope-expert", "song": "OneHope", "difficulty": "Expert",
-      "objectives": [{"type": "score", "min": 345000}],
+      "id": "be-there-for-you-expert", "song": "BeThereForYou", "difficulty": "Expert",
+      "objectives": [{"type": "score", "min": 225000}],
       "x": -0.55
-    },
-    {
-      "id": "lift-off-expert-faster-song", "song": "LiftOff", "difficulty": "Expert",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 60}],
-      "modifiers": ["fasterSong"],
-      "x": 0.55
-    },
-    {
-      "id": "magic-expert-plus", "song": "Magic", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "combo", "min": 60}],
-      "x": -0.55
-    },
-    {
-      "id": "spooky-beat-expert-faster-song", "song": "SpookyBeat", "difficulty": "Expert",
-      "branch": true,
-      "objectives": [{"type": "badCuts", "max": 25}, {"type": "misses", "max": 40}],
-      "modifiers": ["fasterSong"],
-      "x": 0.55
-    },
-    {
-      "id": "100-bills-expert-faster-song", "song": "100Bills", "difficulty": "Expert",
-      "objectives": [{"type": "score", "min": 205000}],
-      "modifiers": ["fasterSong"],
-      "x": -0.5
-    },
-    {
-      "id": "burning-sands-expert", "song": "BurningSands", "difficulty": "Expert",
-      "barrier": true,
-      "objectives": [{"type": "badCuts", "max": 45}, {"type": "combo", "min": 100}],
-      "x": -0.7
-    },
-    {
-      "id": "i-need-you-expert-faster-song", "song": "INeedYou", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 35}],
-      "modifiers": ["fasterSong"],
-      "x": 0.55
-    },
-    {
-      "id": "one-hope-expert-disappearing-arrows", "song": "OneHope", "difficulty": "Expert",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 55}],
-      "modifiers": ["disappearingArrows"],
-      "x": -0.55
-    },
-    {
-      "id": "angel-voices-expert", "song": "AngelVoices", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 130}, {"type": "misses", "max": 90}],
-      "x": 0.85
-    },
-    {
-      "id": "lvl-insane-one-saber-expert", "song": "LvlInsane", "difficulty": "Expert", "characteristic": "OneSaber",
-      "branch": true,
-      "objectives": [{"type": "combo", "min": 40}],
-      "x": 0
-    },
-    {
-      "id": "legend-expert", "song": "Legend", "difficulty": "Expert",
-      "branch": true, "deadEnd": true,
-      "objectives": [{"type": "score", "min": 135000}],
-      "x": -0.85
-    },
-    {
-      "id": "unlimited-power-expert", "song": "UnlimitedPower", "difficulty": "Expert",
-      "objectives": [{"type": "score", "min": 180000}],
-      "x": 0.55
     },
     {
       "id": "elixia-expert-faster-song", "song": "Elixia", "difficulty": "Expert",
       "branch": true,
-      "objectives": [{"type": "combo", "min": 50}],
+      "objectives": [{"type": "misses", "max": 50}],
+      "modifiers": ["fasterSong"],
+      "x": 0.55
+    },
+    {
+      "id": "reason-for-living-expert", "song": "ReasonForLiving", "difficulty": "Expert",
+      "objectives": [{"type": "combo", "min": 75}],
+      "x": -0.55
+    },
+    {
+      "id": "escape-expert-pro-mode", "song": "Escape", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "badCuts", "max": 25}, {"type": "misses", "max": 40}],
+      "modifiers": ["proMode"],
+      "x": 0.55
+    },
+    {
+      "id": "unlimited-power-expert", "song": "UnlimitedPower", "difficulty": "Expert",
+      "objectives": [{"type": "score", "min": 165000}],
+      "x": -0.5
+    },
+    {
+      "id": "angel-voices-expert", "song": "AngelVoices", "difficulty": "Expert",
+      "barrier": true,
+      "objectives": [{"type": "badCuts", "max": 70}, {"type": "combo", "min": 115}],
+      "x": -0.7
+    },
+    {
+      "id": "give-a-little-love-expert", "song": "GiveALittleLove", "difficulty": "Expert",
+      "objectives": [{"type": "misses", "max": 65}],
+      "x": 0.55
+    },
+    {
+      "id": "lvl-insane-expert-faster-song", "song": "LvlInsane", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 30}],
+      "modifiers": ["fasterSong"],
+      "x": -0.55
+    },
+    {
+      "id": "final-boss-chan-hard", "song": "FinalBossChan", "difficulty": "Hard",
+      "objectives": [{"type": "combo", "min": 90}, {"type": "misses", "max": 85}],
+      "x": 0.85
+    },
+    {
+      "id": "beat-saber-expert-faster-song", "song": "BeatSaber", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "combo", "min": 25}],
+      "modifiers": ["fasterSong"],
+      "x": 0
+    },
+    {
+      "id": "pop-stars-expert-pro-mode", "song": "PopStars", "difficulty": "Expert",
+      "branch": true, "deadEnd": true,
+      "objectives": [{"type": "score", "min": 300000}],
+      "modifiers": ["proMode"],
+      "x": -0.85
+    },
+    {
+      "id": "spooky-beat-expert", "song": "SpookyBeat", "difficulty": "Expert",
+      "objectives": [{"type": "score", "min": 230000}],
+      "x": 0.55
+    },
+    {
+      "id": "commercial-pumping-expert-pro-mode", "song": "CommercialPumping", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "combo", "min": 40}],
+      "modifiers": ["proMode"],
+      "x": -0.55
+    },
+    {
+      "id": "magic-expert", "song": "Magic", "difficulty": "Expert",
+      "objectives": [{"type": "misses", "max": 50}],
+      "x": 0
+    },
+    {
+      "id": "escape-expert-plus", "song": "Escape", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "misses", "max": 55}],
+      "x": -0.2
+    },
+    {
+      "id": "full-charge-expert", "song": "FullCharge", "difficulty": "Expert",
+      "objectives": [{"type": "score", "min": 255000}],
+      "x": -0.7
+    },
+    {
+      "id": "rum-n-bass-expert-disappearing-arrows", "song": "RumNBass", "difficulty": "Expert",
+      "objectives": [{"type": "misses", "max": 55}],
+      "modifiers": ["disappearingArrows"],
+      "x": -0.55
+    },
+    {
+      "id": "fit-beat-expert-disappearing-arrows", "song": "FitBeat", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 40}],
+      "modifiers": ["disappearingArrows"],
+      "x": 0.55
+    },
+    {
+      "id": "immortal-expert", "song": "Immortal", "difficulty": "Expert",
+      "objectives": [{"type": "combo", "min": 65}],
+      "x": -0.55
+    },
+    {
+      "id": "turn-me-on-expert-faster-song", "song": "TurnMeOn", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "combo", "min": 35}],
+      "modifiers": ["fasterSong"],
+      "x": 0.55
+    },
+    {
+      "id": "one-hope-expert", "song": "OneHope", "difficulty": "Expert",
+      "objectives": [{"type": "misses", "max": 65}],
+      "x": 0.6
+    },
+    {
+      "id": "commercial-pumping-expert-faster-song", "song": "CommercialPumping", "difficulty": "Expert",
+      "barrier": true,
+      "objectives": [{"type": "combo", "min": 45}],
+      "modifiers": ["fasterSong"],
+      "x": 0.7
+    },
+    {
+      "id": "beat-saber-one-saber-expert", "song": "BeatSaber", "difficulty": "Expert", "characteristic": "OneSaber",
+      "objectives": [{"type": "score", "min": 100000}],
+      "x": 0.55
+    },
+    {
+      "id": "100-bills-expert-faster-song", "song": "100Bills", "difficulty": "Expert",
+      "branch": true, "deadEnd": true,
+      "objectives": [{"type": "misses", "max": 40}],
       "modifiers": ["fasterSong"],
       "x": -0.55
     },
     {
       "id": "lift-off-expert", "song": "LiftOff", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 55}],
-      "x": 0
-    },
-    {
-      "id": "fit-beat-expert", "song": "FitBeat", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 35}],
-      "x": -0.2
-    },
-    {
-      "id": "curtains-all-night-long-expert", "song": "CurtainsAllNightLong", "difficulty": "Expert",
-      "objectives": [{"type": "score", "min": 375000}],
-      "x": -0.7
-    },
-    {
-      "id": "escape-expert-plus-disappearing-arrows", "song": "Escape", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "misses", "max": 45}],
-      "modifiers": ["disappearingArrows"],
-      "x": -0.55
-    },
-    {
-      "id": "origins-expert-plus", "song": "Origins", "difficulty": "ExpertPlus",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 45}],
-      "x": 0.55
-    },
-    {
-      "id": "damage-expert", "song": "Damage", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 90}],
-      "x": -0.55
-    },
-    {
-      "id": "reason-for-living-expert-faster-song", "song": "ReasonForLiving", "difficulty": "Expert",
-      "branch": true,
-      "objectives": [{"type": "combo", "min": 90}],
-      "modifiers": ["fasterSong"],
-      "x": 0.55
-    },
-    {
-      "id": "into-the-dream-one-saber-expert-plus", "song": "IntoTheDream", "difficulty": "ExpertPlus", "characteristic": "OneSaber",
-      "objectives": [{"type": "misses", "max": 60}],
-      "x": 0.6
-    },
-    {
-      "id": "breezer-no-arrows-expert-small-cubes", "song": "Breezer", "difficulty": "Expert", "characteristic": "NoArrows",
-      "barrier": true,
-      "objectives": [{"type": "combo", "min": 40}],
-      "modifiers": ["smallCubes"],
-      "x": 0.7
-    },
-    {
-      "id": "give-a-little-love-expert-plus", "song": "GiveALittleLove", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "score", "min": 385000}],
-      "x": 0.55
-    },
-    {
-      "id": "immortal-expert-disappearing-arrows", "song": "Immortal", "difficulty": "Expert",
-      "branch": true, "deadEnd": true,
-      "objectives": [{"type": "misses", "max": 50}],
-      "modifiers": ["disappearingArrows"],
-      "x": -0.55
-    },
-    {
-      "id": "be-there-for-you-expert-faster-song", "song": "BeThereForYou", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 40}],
-      "modifiers": ["fasterSong"],
+      "objectives": [{"type": "misses", "max": 65}],
       "x": -0.4
     },
     {
-      "id": "country-rounds-expert-plus-faster-song", "song": "CountryRounds", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "score", "min": 375000}],
-      "modifiers": ["fasterSong"],
+      "id": "ludicrous-plus-one-saber-expert", "song": "LudicrousPlus", "difficulty": "Expert", "characteristic": "OneSaber",
+      "objectives": [{"type": "score", "min": 185000}],
       "x": -0.7
     },
     {
-      "id": "i-wanna-be-a-machine-expert", "song": "IWannaBeAMachine", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 110}, {"type": "misses", "max": 75}],
-      "x": -0.55
-    },
-    {
-      "id": "balearic-pumping-expert-plus", "song": "BalearicPumping", "difficulty": "ExpertPlus",
-      "branch": true,
-      "objectives": [{"type": "score", "min": 295000}],
-      "x": 0.55
-    },
-    {
-      "id": "spooky-beat-expert-plus", "song": "SpookyBeat", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "badCuts", "max": 30}, {"type": "misses", "max": 45}],
-      "x": -0.55
-    },
-    {
-      "id": "curtains-all-night-long-hard-disappearing-arrows", "song": "CurtainsAllNightLong", "difficulty": "Hard",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 45}],
-      "modifiers": ["disappearingArrows"],
-      "x": 0.55
-    },
-    {
-      "id": "elixia-expert-plus", "song": "Elixia", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "score", "min": 365000}],
-      "x": -0.55
-    },
-    {
-      "id": "damage-expert-small-cubes", "song": "Damage", "difficulty": "Expert",
-      "branch": true,
-      "objectives": [{"type": "combo", "min": 100}],
-      "modifiers": ["smallCubes"],
-      "x": 0.55
-    },
-    {
-      "id": "full-charge-expert-strict-angles", "song": "FullCharge", "difficulty": "Expert",
-      "objectives": [{"type": "badCuts", "max": 30}],
-      "modifiers": ["strictAngles"],
-      "x": 0.6
-    },
-    {
-      "id": "ludicrous-plus-expert", "song": "LudicrousPlus", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 60}],
-      "x": 0
-    },
-    {
-      "id": "one-hope-expert-faster-song", "song": "OneHope", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 55}],
-      "modifiers": ["fasterSong"],
-      "x": 0.55
-    },
-    {
-      "id": "heavy-weight-expert-disappearing-arrows", "song": "HeavyWeight", "difficulty": "Expert",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 80}],
-      "modifiers": ["disappearingArrows"],
-      "x": -0.55
-    },
-    {
       "id": "cathedral-expert", "song": "Cathedral", "difficulty": "Expert",
-      "barrier": true,
-      "objectives": [{"type": "badCuts", "max": 45}, {"type": "misses", "max": 70}],
-      "x": 0.55
+      "objectives": [{"type": "combo", "min": 100}, {"type": "misses", "max": 85}],
+      "x": -0.55
     },
     {
-      "id": "lift-off-expert-plus-strict-angles", "song": "LiftOff", "difficulty": "ExpertPlus",
+      "id": "country-rounds-expert-pro-mode", "song": "CountryRounds", "difficulty": "Expert",
       "branch": true,
-      "objectives": [{"type": "badCuts", "max": 40}],
-      "modifiers": ["strictAngles"],
-      "x": -0.55
-    },
-    {
-      "id": "beat-saber-expert-faster-song", "song": "BeatSaber", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 30}],
-      "modifiers": ["fasterSong"],
-      "x": -0.2
-    },
-    {
-      "id": "firestarter-one-saber-expert", "song": "Firestarter", "difficulty": "Expert", "characteristic": "OneSaber",
-      "objectives": [{"type": "score", "min": 325000}],
-      "x": 0.5
-    },
-    {
-      "id": "rum-n-bass-expert", "song": "RumNBass", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 70}],
-      "x": -0.55
-    },
-    {
-      "id": "escape-expert-plus-faster-song", "song": "Escape", "difficulty": "ExpertPlus",
-      "branch": true, "deadEnd": true,
-      "objectives": [{"type": "misses", "max": 45}],
-      "modifiers": ["fasterSong"],
-      "x": 0.55
-    },
-    {
-      "id": "untamed-expert", "song": "Untamed", "difficulty": "Expert",
-      "objectives": [{"type": "score", "min": 450000}, {"type": "misses", "max": 65}],
-      "x": 0
-    },
-    {
-      "id": "pop-stars-expert-plus", "song": "PopStars", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "misses", "max": 70}],
-      "x": -0.3
-    },
-    {
-      "id": "turn-me-on-expert-pro-mode", "song": "TurnMeOn", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 25}],
+      "objectives": [{"type": "score", "min": 250000}],
       "modifiers": ["proMode"],
       "x": 0.55
     },
     {
-      "id": "crab-rave-expert-plus-faster-song", "song": "CrabRave", "difficulty": "ExpertPlus",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 50}],
+      "id": "rum-n-bass-expert-faster-song", "song": "RumNBass", "difficulty": "Expert",
+      "objectives": [{"type": "badCuts", "max": 35}, {"type": "misses", "max": 55}],
       "modifiers": ["fasterSong"],
       "x": -0.55
+    },
+    {
+      "id": "balearic-pumping-expert-strict-angles", "song": "BalearicPumping", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 40}],
+      "modifiers": ["strictAngles"],
+      "x": 0.55
+    },
+    {
+      "id": "firestarter-one-saber-expert", "song": "Firestarter", "difficulty": "Expert", "characteristic": "OneSaber",
+      "objectives": [{"type": "score", "min": 305000}],
+      "x": -0.55
+    },
+    {
+      "id": "give-a-little-love-expert-strict-angles", "song": "GiveALittleLove", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "combo", "min": 75}],
+      "modifiers": ["strictAngles"],
+      "x": 0.55
     },
     {
       "id": "it-takes-me-expert", "song": "ItTakesMe", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 110}],
-      "x": 0.55
-    },
-    {
-      "id": "be-there-for-you-expert-plus-faster-song", "song": "BeThereForYou", "difficulty": "ExpertPlus",
-      "branch": true,
-      "objectives": [{"type": "combo", "min": 90}],
-      "modifiers": ["fasterSong"],
-      "x": -0.55
-    },
-    {
-      "id": "reason-for-living-one-saber-expert", "song": "ReasonForLiving", "difficulty": "Expert", "characteristic": "OneSaber",
-      "objectives": [{"type": "misses", "max": 45}],
-      "x": 0.55
-    },
-    {
-      "id": "magic-expert-plus-faster-song", "song": "Magic", "difficulty": "ExpertPlus",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 45}],
-      "modifiers": ["fasterSong"],
-      "x": -0.55
-    },
-    {
-      "id": "origins-expert-plus-disappearing-arrows", "song": "Origins", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "score", "min": 290000}],
-      "modifiers": ["disappearingArrows"],
+      "objectives": [{"type": "badCuts", "max": 50}],
       "x": 0.6
     },
     {
-      "id": "dollar-seventy-eight-hard", "song": "DollarSeventyEight", "difficulty": "Hard",
-      "barrier": true,
-      "objectives": [{"type": "badCuts", "max": 30}, {"type": "misses", "max": 45}],
-      "x": 0.7
-    },
-    {
-      "id": "legend-expert-plus", "song": "Legend", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "score", "min": 320000}],
-      "x": -0.55
-    },
-    {
-      "id": "cathedral-expert-faster-song", "song": "Cathedral", "difficulty": "Expert",
-      "branch": true,
-      "objectives": [{"type": "badCuts", "max": 45}, {"type": "misses", "max": 70}],
-      "modifiers": ["fasterSong"],
-      "x": 0.55
-    },
-    {
-      "id": "burning-sands-expert-plus", "song": "BurningSands", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "combo", "min": 140}],
-      "x": -0.55
-    },
-    {
-      "id": "into-the-dream-expert-disappearing-arrows", "song": "IntoTheDream", "difficulty": "Expert",
-      "branch": true,
-      "objectives": [{"type": "score", "min": 405000}],
-      "modifiers": ["disappearingArrows"],
-      "x": 0.55
-    },
-    {
-      "id": "balearic-pumping-expert-plus-faster-song", "song": "BalearicPumping", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "misses", "max": 45}],
-      "modifiers": ["fasterSong"],
-      "x": -0.7
-    },
-    {
-      "id": "world-wide-web-expert", "song": "WorldWideWeb", "difficulty": "Expert",
-      "objectives": [{"type": "score", "min": 420000}, {"type": "combo", "min": 100}],
+      "id": "elixia-expert-plus", "song": "Elixia", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "combo", "min": 80}],
       "x": 0
     },
     {
-      "id": "immortal-expert-plus-disappearing-arrows", "song": "Immortal", "difficulty": "ExpertPlus",
+      "id": "crab-rave-expert", "song": "CrabRave", "difficulty": "Expert",
       "objectives": [{"type": "misses", "max": 55}],
-      "modifiers": ["disappearingArrows"],
       "x": 0.55
     },
     {
-      "id": "unlimited-power-one-saber-expert", "song": "UnlimitedPower", "difficulty": "Expert", "characteristic": "OneSaber",
-      "branch": true, "deadEnd": true,
-      "objectives": [{"type": "combo", "min": 50}],
-      "x": -0.55
-    },
-    {
-      "id": "crab-rave-expert-plus", "song": "CrabRave", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "score", "min": 365000}],
-      "x": 0.7
-    },
-    {
-      "id": "heavy-weight-expert-plus", "song": "HeavyWeight", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "combo", "min": 160}],
-      "x": 0.5
-    },
-    {
-      "id": "fit-beat-one-saber-expert", "song": "FitBeat", "difficulty": "Expert", "characteristic": "OneSaber",
-      "objectives": [{"type": "misses", "max": 25}],
-      "x": -0.55
-    },
-    {
-      "id": "give-a-little-love-expert-plus-faster-song", "song": "GiveALittleLove", "difficulty": "ExpertPlus",
+      "id": "reason-for-living-expert-faster-song", "song": "ReasonForLiving", "difficulty": "Expert",
       "branch": true,
-      "objectives": [{"type": "misses", "max": 55}],
+      "objectives": [{"type": "misses", "max": 70}],
       "modifiers": ["fasterSong"],
-      "x": 0.55
-    },
-    {
-      "id": "firestarter-expert", "song": "Firestarter", "difficulty": "Expert",
-      "objectives": [{"type": "score", "min": 490000}],
-      "x": -0.85
-    },
-    {
-      "id": "elixia-expert-plus-disappearing-arrows", "song": "Elixia", "difficulty": "ExpertPlus",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 50}],
-      "modifiers": ["disappearingArrows"],
-      "x": 0
-    },
-    {
-      "id": "world-wide-web-expert-disappearing-arrows", "song": "WorldWideWeb", "difficulty": "Expert",
-      "branch": true, "deadEnd": true,
-      "objectives": [{"type": "score", "min": 425000}],
-      "modifiers": ["disappearingArrows"],
-      "x": 0.85
-    },
-    {
-      "id": "lift-off-expert-plus", "song": "LiftOff", "difficulty": "ExpertPlus",
-      "barrier": true,
-      "objectives": [{"type": "misses", "max": 60}],
       "x": -0.55
     },
     {
-      "id": "spooky-beat-expert-plus-disappearing-arrows", "song": "SpookyBeat", "difficulty": "ExpertPlus",
-      "branch": true,
-      "objectives": [{"type": "badCuts", "max": 30}, {"type": "misses", "max": 45}],
-      "modifiers": ["disappearingArrows"],
+      "id": "spin-eternally-hard", "song": "SpinEternally", "difficulty": "Hard",
+      "barrier": true,
+      "objectives": [{"type": "badCuts", "max": 50}, {"type": "misses", "max": 80}],
       "x": 0.55
     },
     {
-      "id": "i-need-you-expert-plus", "song": "INeedYou", "difficulty": "ExpertPlus",
+      "id": "spooky-beat-expert-pro-mode", "song": "SpookyBeat", "difficulty": "Expert",
+      "branch": true,
       "objectives": [{"type": "badCuts", "max": 30}],
-      "x": -0.1
+      "modifiers": ["proMode"],
+      "x": -0.55
     },
     {
-      "id": "the-master-hard", "song": "TheMaster", "difficulty": "Hard",
-      "objectives": [{"type": "combo", "min": 80}, {"type": "misses", "max": 45}],
+      "id": "danger-hard", "song": "Danger", "difficulty": "Hard",
+      "objectives": [{"type": "combo", "min": 85}],
+      "x": -0.2
+    },
+    {
+      "id": "origins-expert", "song": "Origins", "difficulty": "Expert",
+      "objectives": [{"type": "score", "min": 255000}],
       "x": 0.5
     },
     {
-      "id": "100-bills-expert-plus-faster-song", "song": "100Bills", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "misses", "max": 50}],
+      "id": "magic-expert-plus", "song": "Magic", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "combo", "min": 70}],
+      "x": -0.55
+    },
+    {
+      "id": "unlimited-power-expert-faster-song", "song": "UnlimitedPower", "difficulty": "Expert",
+      "branch": true, "deadEnd": true,
+      "objectives": [{"type": "misses", "max": 35}],
       "modifiers": ["fasterSong"],
+      "x": 0.55
+    },
+    {
+      "id": "be-there-for-you-expert-plus", "song": "BeThereForYou", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "score", "min": 360000}, {"type": "misses", "max": 65}],
+      "x": 0
+    },
+    {
+      "id": "give-a-little-love-expert-plus", "song": "GiveALittleLove", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "misses", "max": 65}],
+      "x": -0.3
+    },
+    {
+      "id": "breezer-expert-plus", "song": "Breezer", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "misses", "max": 45}],
+      "x": 0.55
+    },
+    {
+      "id": "immortal-expert-small-cubes", "song": "Immortal", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 55}],
+      "modifiers": ["smallCubes"],
+      "x": -0.55
+    },
+    {
+      "id": "i-wanna-be-a-machine-expert", "song": "IWannaBeAMachine", "difficulty": "Expert",
+      "objectives": [{"type": "combo", "min": 115}],
+      "x": 0.55
+    },
+    {
+      "id": "one-hope-expert-disappearing-arrows", "song": "OneHope", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "combo", "min": 85}],
+      "modifiers": ["disappearingArrows"],
+      "x": -0.55
+    },
+    {
+      "id": "country-rounds-expert-plus", "song": "CountryRounds", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "misses", "max": 65}],
       "x": 0.55
     },
     {
       "id": "angel-voices-expert-faster-song", "song": "AngelVoices", "difficulty": "Expert",
       "branch": true,
-      "objectives": [{"type": "misses", "max": 80}],
+      "objectives": [{"type": "misses", "max": 95}],
       "modifiers": ["fasterSong"],
       "x": -0.55
     },
     {
-      "id": "curtains-all-night-long-expert-disappearing-arrows", "song": "CurtainsAllNightLong", "difficulty": "Expert",
-      "objectives": [{"type": "score", "min": 400000}, {"type": "misses", "max": 55}],
-      "modifiers": ["disappearingArrows"],
-      "x": 0.55
+      "id": "100-bills-expert-plus", "song": "100Bills", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "score", "min": 355000}],
+      "x": 0.6
     },
     {
-      "id": "it-takes-me-expert-disappearing-arrows", "song": "ItTakesMe", "difficulty": "Expert",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 65}],
-      "modifiers": ["disappearingArrows"],
+      "id": "danger-hard-pro-mode", "song": "Danger", "difficulty": "Hard",
+      "barrier": true,
+      "objectives": [{"type": "badCuts", "max": 40}, {"type": "misses", "max": 65}],
+      "modifiers": ["proMode"],
+      "x": 0.7
+    },
+    {
+      "id": "ludicrous-plus-expert", "song": "LudicrousPlus", "difficulty": "Expert",
+      "objectives": [{"type": "score", "min": 240000}],
       "x": -0.55
     },
     {
-      "id": "magic-one-saber-expert", "song": "Magic", "difficulty": "Expert", "characteristic": "OneSaber",
-      "objectives": [{"type": "misses", "max": 35}],
-      "x": -0.4
+      "id": "cathedral-expert-small-cubes", "song": "Cathedral", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "badCuts", "max": 50}, {"type": "misses", "max": 75}],
+      "modifiers": ["smallCubes"],
+      "x": 0.55
     },
     {
-      "id": "danger-hard", "song": "Danger", "difficulty": "Hard",
-      "objectives": [{"type": "badCuts", "max": 35}, {"type": "misses", "max": 55}],
+      "id": "lift-off-expert-plus", "song": "LiftOff", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "combo", "min": 100}],
+      "x": -0.55
+    },
+    {
+      "id": "escape-expert-plus-faster-song", "song": "Escape", "difficulty": "ExpertPlus",
+      "branch": true,
+      "objectives": [{"type": "score", "min": 290000}],
+      "modifiers": ["fasterSong"],
+      "x": 0.55
+    },
+    {
+      "id": "i-wanna-be-a-machine-expert-plus", "song": "IWannaBeAMachine", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "misses", "max": 80}],
       "x": -0.7
     },
     {
-      "id": "one-hope-expert-plus", "song": "OneHope", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "score", "min": 485000}],
-      "x": -0.55
+      "id": "balearic-pumping-expert-plus", "song": "BalearicPumping", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "score", "min": 295000}, {"type": "combo", "min": 70}],
+      "x": 0
     },
     {
-      "id": "ludicrous-plus-one-saber-expert-plus", "song": "LudicrousPlus", "difficulty": "ExpertPlus", "characteristic": "OneSaber",
-      "branch": true, "deadEnd": true,
-      "objectives": [{"type": "combo", "min": 50}],
+      "id": "lvl-insane-one-saber-expert", "song": "LvlInsane", "difficulty": "Expert", "characteristic": "OneSaber",
+      "objectives": [{"type": "misses", "max": 30}],
       "x": 0.55
     },
     {
-      "id": "angel-voices-expert-disappearing-arrows", "song": "AngelVoices", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 160}],
-      "modifiers": ["disappearingArrows"],
-      "x": 0.2
+      "id": "full-charge-expert-faster-song", "song": "FullCharge", "difficulty": "Expert",
+      "branch": true, "deadEnd": true,
+      "objectives": [{"type": "combo", "min": 70}],
+      "modifiers": ["fasterSong"],
+      "x": -0.55
     },
     {
-      "id": "commercial-pumping-expert-faster-song", "song": "CommercialPumping", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 30}],
-      "modifiers": ["fasterSong"],
+      "id": "spin-eternally-hard-small-cubes", "song": "SpinEternally", "difficulty": "Hard",
+      "objectives": [{"type": "score", "min": 475000}],
+      "modifiers": ["smallCubes"],
       "x": 0.7
     },
     {
       "id": "it-takes-me-expert-plus", "song": "ItTakesMe", "difficulty": "ExpertPlus",
-      "barrier": true,
-      "objectives": [{"type": "combo", "min": 140}],
+      "objectives": [{"type": "combo", "min": 125}],
+      "x": 0.5
+    },
+    {
+      "id": "heavy-weight-expert", "song": "HeavyWeight", "difficulty": "Expert",
+      "objectives": [{"type": "misses", "max": 80}],
+      "x": -0.55
+    },
+    {
+      "id": "crab-rave-expert-plus-pro-mode", "song": "CrabRave", "difficulty": "ExpertPlus",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 55}],
+      "modifiers": ["proMode"],
       "x": 0.55
     },
     {
-      "id": "immortal-expert-plus-faster-song", "song": "Immortal", "difficulty": "ExpertPlus",
+      "id": "into-the-dream-expert", "song": "IntoTheDream", "difficulty": "Expert",
+      "objectives": [{"type": "score", "min": 395000}],
+      "x": -0.85
+    },
+    {
+      "id": "lift-off-expert-faster-song", "song": "LiftOff", "difficulty": "Expert",
       "branch": true,
       "objectives": [{"type": "misses", "max": 55}],
       "modifiers": ["fasterSong"],
+      "x": 0
+    },
+    {
+      "id": "breezer-expert-plus-small-cubes", "song": "Breezer", "difficulty": "ExpertPlus",
+      "branch": true, "deadEnd": true,
+      "objectives": [{"type": "score", "min": 280000}],
+      "modifiers": ["smallCubes"],
+      "x": 0.85
+    },
+    {
+      "id": "power-of-the-saber-blade-hard", "song": "PowerOfTheSaberBlade", "difficulty": "Hard",
+      "barrier": true,
+      "objectives": [{"type": "misses", "max": 95}],
       "x": -0.55
     },
     {
-      "id": "untamed-hard-disappearing-arrows", "song": "Untamed", "difficulty": "Hard",
-      "objectives": [{"type": "misses", "max": 40}],
-      "modifiers": ["disappearingArrows"],
+      "id": "be-there-for-you-expert-plus-strict-angles", "song": "BeThereForYou", "difficulty": "ExpertPlus",
+      "branch": true,
+      "objectives": [{"type": "badCuts", "max": 40}, {"type": "misses", "max": 60}],
+      "modifiers": ["strictAngles"],
       "x": 0.55
     },
     {
-      "id": "origins-one-saber-expert", "song": "Origins", "difficulty": "Expert", "characteristic": "OneSaber",
-      "branch": true,
-      "objectives": [{"type": "combo", "min": 50}],
-      "x": -0.55
-    },
-    {
-      "id": "spin-eternally-hard", "song": "SpinEternally", "difficulty": "Hard",
-      "objectives": [{"type": "score", "min": 505000}],
-      "x": 0.55
-    },
-    {
-      "id": "burning-sands-expert-strict-angles", "song": "BurningSands", "difficulty": "Expert",
-      "branch": true,
+      "id": "damage-expert", "song": "Damage", "difficulty": "Expert",
       "objectives": [{"type": "badCuts", "max": 40}],
+      "x": -0.1
+    },
+    {
+      "id": "angel-voices-one-saber-expert", "song": "AngelVoices", "difficulty": "Expert", "characteristic": "OneSaber",
+      "objectives": [{"type": "combo", "min": 150}, {"type": "misses", "max": 90}],
+      "x": 0.5
+    },
+    {
+      "id": "curtains-all-night-long-expert", "song": "CurtainsAllNightLong", "difficulty": "Expert",
+      "objectives": [{"type": "misses", "max": 60}],
+      "x": 0.55
+    },
+    {
+      "id": "give-a-little-love-expert-plus-disappearing-arrows", "song": "GiveALittleLove", "difficulty": "ExpertPlus",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 60}],
+      "modifiers": ["disappearingArrows"],
+      "x": -0.55
+    },
+    {
+      "id": "cathedral-expert-plus", "song": "Cathedral", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "score", "min": 600000}, {"type": "misses", "max": 85}],
+      "x": 0.55
+    },
+    {
+      "id": "i-wanna-be-a-machine-expert-strict-angles", "song": "IWannaBeAMachine", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 75}],
       "modifiers": ["strictAngles"],
       "x": -0.55
     },
     {
-      "id": "i-wanna-be-a-machine-expert-plus", "song": "IWannaBeAMachine", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "misses", "max": 70}],
+      "id": "heavy-weight-expert-plus", "song": "HeavyWeight", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "misses", "max": 95}],
+      "x": -0.4
+    },
+    {
+      "id": "world-wide-web-expert", "song": "WorldWideWeb", "difficulty": "Expert",
+      "objectives": [{"type": "badCuts", "max": 40}, {"type": "misses", "max": 60}],
       "x": -0.7
     },
     {
-      "id": "cathedral-expert-plus", "song": "Cathedral", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "score", "min": 625000}, {"type": "badCuts", "max": 50}],
-      "x": 0
-    },
-    {
-      "id": "lvl-insane-expert-plus", "song": "LvlInsane", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "combo", "min": 80}],
+      "id": "100-bills-expert-plus-small-cubes", "song": "100Bills", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "score", "min": 370000}],
+      "modifiers": ["smallCubes"],
       "x": -0.55
     },
     {
-      "id": "rum-n-bass-expert-plus", "song": "RumNBass", "difficulty": "ExpertPlus",
-      "branch": true,
-      "objectives": [{"type": "combo", "min": 130}],
+      "id": "crab-rave-expert-faster-song", "song": "CrabRave", "difficulty": "Expert",
+      "branch": true, "deadEnd": true,
+      "objectives": [{"type": "combo", "min": 80}],
+      "modifiers": ["fasterSong"],
       "x": 0.55
     },
     {
-      "id": "be-there-for-you-expert-plus", "song": "BeThereForYou", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "score", "min": 400000}],
+      "id": "origins-expert-plus", "song": "Origins", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "combo", "min": 75}],
+      "x": 0.2
+    },
+    {
+      "id": "full-charge-expert-plus-disappearing-arrows", "song": "FullCharge", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "misses", "max": 55}],
+      "modifiers": ["disappearingArrows"],
+      "x": 0.7
+    },
+    {
+      "id": "magic-one-saber-expert", "song": "Magic", "difficulty": "Expert", "characteristic": "OneSaber",
+      "barrier": true,
+      "objectives": [{"type": "combo", "min": 65}],
+      "x": 0.55
+    },
+    {
+      "id": "immortal-expert-plus-small-cubes", "song": "Immortal", "difficulty": "ExpertPlus",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 60}],
+      "modifiers": ["smallCubes"],
       "x": -0.55
     },
     {
-      "id": "dollar-seventy-eight-hard-faster-song", "song": "DollarSeventyEight", "difficulty": "Hard",
+      "id": "reason-for-living-expert-plus", "song": "ReasonForLiving", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "misses", "max": 65}],
+      "x": 0.55
+    },
+    {
+      "id": "burning-sands-expert-disappearing-arrows", "song": "BurningSands", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "combo", "min": 120}],
+      "modifiers": ["disappearingArrows"],
+      "x": -0.55
+    },
+    {
+      "id": "into-the-dream-one-saber-expert-plus", "song": "IntoTheDream", "difficulty": "ExpertPlus", "characteristic": "OneSaber",
+      "objectives": [{"type": "score", "min": 400000}],
+      "x": 0.55
+    },
+    {
+      "id": "elixia-expert-plus-faster-song", "song": "Elixia", "difficulty": "ExpertPlus",
+      "branch": true,
+      "objectives": [{"type": "badCuts", "max": 35}],
+      "modifiers": ["fasterSong"],
+      "x": -0.55
+    },
+    {
+      "id": "ludicrous-plus-one-saber-expert-plus", "song": "LudicrousPlus", "difficulty": "ExpertPlus", "characteristic": "OneSaber",
+      "objectives": [{"type": "misses", "max": 30}],
+      "x": -0.7
+    },
+    {
+      "id": "firestarter-expert", "song": "Firestarter", "difficulty": "Expert",
+      "objectives": [{"type": "score", "min": 490000}, {"type": "badCuts", "max": 45}],
+      "x": 0
+    },
+    {
+      "id": "untamed-expert", "song": "Untamed", "difficulty": "Expert",
+      "objectives": [{"type": "combo", "min": 120}],
+      "x": -0.55
+    },
+    {
+      "id": "magic-expert-plus-faster-song", "song": "Magic", "difficulty": "ExpertPlus",
+      "branch": true,
+      "objectives": [{"type": "combo", "min": 80}],
+      "modifiers": ["fasterSong"],
+      "x": 0.55
+    },
+    {
+      "id": "it-takes-me-expert-plus-disappearing-arrows", "song": "ItTakesMe", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "score", "min": 530000}],
+      "modifiers": ["disappearingArrows"],
+      "x": -0.55
+    },
+    {
+      "id": "spooky-beat-expert-plus-disappearing-arrows", "song": "SpookyBeat", "difficulty": "ExpertPlus",
       "branch": true,
       "objectives": [{"type": "misses", "max": 45}],
+      "modifiers": ["disappearingArrows"],
+      "x": 0.55
+    },
+    {
+      "id": "country-rounds-expert-plus-faster-song", "song": "CountryRounds", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "misses", "max": 55}],
       "modifiers": ["fasterSong"],
+      "x": 0.4
+    },
+    {
+      "id": "be-there-for-you-one-saber-expert", "song": "BeThereForYou", "difficulty": "Expert", "characteristic": "OneSaber",
+      "objectives": [{"type": "score", "min": 265000}],
+      "x": -0.2
+    },
+    {
+      "id": "burning-sands-expert-plus", "song": "BurningSands", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "combo", "min": 155}],
       "x": 0.55
     },
     {
       "id": "damage-expert-disappearing-arrows", "song": "Damage", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 55}],
-      "modifiers": ["disappearingArrows"],
-      "x": 0.4
-    },
-    {
-      "id": "full-charge-expert-plus-faster-song", "song": "FullCharge", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "score", "min": 375000}],
-      "modifiers": ["fasterSong"],
-      "x": -0.2
-    },
-    {
-      "id": "world-wide-web-expert-strict-angles", "song": "WorldWideWeb", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 110}],
-      "modifiers": ["strictAngles"],
-      "x": 0.55
-    },
-    {
-      "id": "commercial-pumping-expert-strict-angles", "song": "CommercialPumping", "difficulty": "Expert",
       "branch": true, "deadEnd": true,
-      "objectives": [{"type": "badCuts", "max": 20}],
-      "modifiers": ["strictAngles"],
+      "objectives": [{"type": "badCuts", "max": 40}],
+      "modifiers": ["disappearingArrows"],
       "x": -0.55
     },
     {
       "id": "final-boss-chan-expert", "song": "FinalBossChan", "difficulty": "Expert",
       "barrier": true,
-      "objectives": [{"type": "misses", "max": 80}],
+      "objectives": [{"type": "misses", "max": 85}],
       "x": -0.6
     },
     {
-      "id": "unlimited-power-expert-faster-song", "song": "UnlimitedPower", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 50}],
-      "modifiers": ["fasterSong"],
+      "id": "tempo-katana-hard", "song": "TempoKatana", "difficulty": "Hard",
+      "objectives": [{"type": "combo", "min": 135}],
       "x": 0
     },
     {
-      "id": "dollar-seventy-eight-hard-disappearing-arrows", "song": "DollarSeventyEight", "difficulty": "Hard",
-      "objectives": [{"type": "score", "min": 340000}, {"type": "badCuts", "max": 30}],
-      "modifiers": ["disappearingArrows"],
+      "id": "pop-stars-expert-plus", "song": "PopStars", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "score", "min": 495000}, {"type": "badCuts", "max": 40}],
       "x": -0.55
     },
     {
-      "id": "elixia-expert-plus-faster-song", "song": "Elixia", "difficulty": "ExpertPlus",
+      "id": "world-wide-web-expert-pro-mode", "song": "WorldWideWeb", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 55}],
+      "modifiers": ["proMode"],
+      "x": 0.55
+    },
+    {
+      "id": "lustre-hard", "song": "Lustre", "difficulty": "Hard",
+      "objectives": [{"type": "misses", "max": 65}],
+      "x": -0.55
+    },
+    {
+      "id": "heavy-weight-expert-plus-small-cubes", "song": "HeavyWeight", "difficulty": "ExpertPlus",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 85}],
+      "modifiers": ["smallCubes"],
+      "x": 0.55
+    },
+    {
+      "id": "i-need-you-expert-plus", "song": "INeedYou", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "score", "min": 335000}, {"type": "combo", "min": 90}],
+      "x": -0.55
+    },
+    {
+      "id": "curtains-all-night-long-expert-disappearing-arrows", "song": "CurtainsAllNightLong", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "combo", "min": 110}],
+      "modifiers": ["disappearingArrows"],
+      "x": 0.55
+    },
+    {
+      "id": "lvl-insane-expert-plus", "song": "LvlInsane", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "misses", "max": 40}],
+      "x": -0.5
+    },
+    {
+      "id": "legend-expert-plus", "song": "Legend", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "combo", "min": 90}],
+      "x": -0.7
+    },
+    {
+      "id": "rum-n-bass-expert-plus", "song": "RumNBass", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "score", "min": 505000}],
+      "x": 0.55
+    },
+    {
+      "id": "ludicrous-plus-expert-faster-song", "song": "LudicrousPlus", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "score", "min": 265000}],
+      "modifiers": ["fasterSong"],
+      "x": -0.55
+    },
+    {
+      "id": "burning-sands-expert-faster-song", "song": "BurningSands", "difficulty": "Expert",
+      "objectives": [{"type": "misses", "max": 60}],
+      "modifiers": ["fasterSong"],
+      "x": 0.55
+    },
+    {
+      "id": "balearic-pumping-expert-plus-faster-song", "song": "BalearicPumping", "difficulty": "ExpertPlus",
+      "branch": true,
+      "objectives": [{"type": "misses", "max": 40}],
+      "modifiers": ["fasterSong"],
+      "x": -0.55
+    },
+    {
+      "id": "immortal-expert-plus-faster-song", "song": "Immortal", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "score", "min": 425000}],
+      "modifiers": ["fasterSong"],
+      "x": 0.7
+    },
+    {
+      "id": "fit-beat-expert-plus", "song": "FitBeat", "difficulty": "ExpertPlus",
+      "barrier": true,
+      "objectives": [{"type": "misses", "max": 35}],
+      "x": -0.55
+    },
+    {
+      "id": "firestarter-expert-strict-angles", "song": "Firestarter", "difficulty": "Expert",
+      "branch": true,
+      "objectives": [{"type": "score", "min": 515000}],
+      "modifiers": ["strictAngles"],
+      "x": 0.55
+    },
+    {
+      "id": "dollar-seventy-eight-expert", "song": "DollarSeventyEight", "difficulty": "Expert",
+      "objectives": [{"type": "combo", "min": 125}],
+      "x": -0.55
+    },
+    {
+      "id": "into-the-dream-expert-faster-song", "song": "IntoTheDream", "difficulty": "Expert",
       "branch": true,
       "objectives": [{"type": "misses", "max": 50}],
       "modifiers": ["fasterSong"],
@@ -777,109 +858,18 @@
     },
     {
       "id": "the-master-expert", "song": "TheMaster", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 65}],
-      "x": -0.55
-    },
-    {
-      "id": "turn-me-on-expert-faster-song", "song": "TurnMeOn", "difficulty": "Expert",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 25}],
-      "modifiers": ["fasterSong"],
-      "x": 0.55
-    },
-    {
-      "id": "lustre-hard", "song": "Lustre", "difficulty": "Hard",
-      "objectives": [{"type": "score", "min": 520000}, {"type": "combo", "min": 130}],
-      "x": -0.55
-    },
-    {
-      "id": "heavy-weight-expert-plus-disappearing-arrows", "song": "HeavyWeight", "difficulty": "ExpertPlus",
-      "branch": true,
-      "objectives": [{"type": "combo", "min": 180}],
-      "modifiers": ["disappearingArrows"],
-      "x": 0.55
-    },
-    {
-      "id": "ludicrous-plus-expert-plus", "song": "LudicrousPlus", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "misses", "max": 40}],
-      "x": -0.5
-    },
-    {
-      "id": "firestarter-expert-disappearing-arrows", "song": "Firestarter", "difficulty": "Expert",
-      "objectives": [{"type": "combo", "min": 130}],
-      "modifiers": ["disappearingArrows"],
-      "x": -0.7
-    },
-    {
-      "id": "beat-saber-expert", "song": "BeatSaber", "difficulty": "Expert",
-      "objectives": [{"type": "score", "min": 140000}],
-      "x": 0.55
-    },
-    {
-      "id": "untamed-expert-plus", "song": "Untamed", "difficulty": "ExpertPlus",
-      "branch": true,
-      "objectives": [{"type": "score", "min": 520000}],
-      "x": -0.55
-    },
-    {
-      "id": "into-the-dream-expert-faster-song", "song": "IntoTheDream", "difficulty": "Expert",
-      "objectives": [{"type": "misses", "max": 50}],
-      "modifiers": ["fasterSong"],
-      "x": 0.55
-    },
-    {
-      "id": "curtains-all-night-long-expert-strict-angles", "song": "CurtainsAllNightLong", "difficulty": "Expert",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 50}],
-      "modifiers": ["strictAngles"],
-      "x": -0.55
-    },
-    {
-      "id": "tempo-katana-hard", "song": "TempoKatana", "difficulty": "Hard",
-      "objectives": [{"type": "score", "min": 540000}],
-      "x": 0.7
-    },
-    {
-      "id": "danger-hard-faster-song", "song": "Danger", "difficulty": "Hard",
-      "barrier": true,
-      "objectives": [{"type": "misses", "max": 50}],
-      "modifiers": ["fasterSong"],
-      "x": -0.55
-    },
-    {
-      "id": "one-hope-expert-plus-faster-song", "song": "OneHope", "difficulty": "ExpertPlus",
-      "branch": true,
-      "objectives": [{"type": "score", "min": 505000}],
-      "modifiers": ["fasterSong"],
-      "x": 0.55
-    },
-    {
-      "id": "spin-eternally-hard-faster-song", "song": "SpinEternally", "difficulty": "Hard",
-      "objectives": [{"type": "combo", "min": 140}],
-      "modifiers": ["fasterSong"],
-      "x": -0.55
-    },
-    {
-      "id": "the-master-hard-disappearing-arrows", "song": "TheMaster", "difficulty": "Hard",
-      "branch": true,
-      "objectives": [{"type": "misses", "max": 40}],
-      "modifiers": ["disappearingArrows"],
-      "x": 0.55
-    },
-    {
-      "id": "cathedral-expert-plus-disappearing-arrows", "song": "Cathedral", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "score", "min": 645000}],
-      "modifiers": ["disappearingArrows"],
+      "objectives": [{"type": "score", "min": 580000}],
       "x": -0.6
     },
     {
-      "id": "escape-expert-plus", "song": "Escape", "difficulty": "ExpertPlus",
-      "objectives": [{"type": "misses", "max": 40}],
+      "id": "untamed-expert-plus", "song": "Untamed", "difficulty": "ExpertPlus",
+      "objectives": [{"type": "misses", "max": 60}],
       "x": -0.7
     },
     {
-      "id": "power-of-the-saber-blade-hard", "song": "PowerOfTheSaberBlade", "difficulty": "Hard",
+      "id": "power-of-the-saber-blade-hard-faster-song", "song": "PowerOfTheSaberBlade", "difficulty": "Hard",
       "objectives": [{"type": "score", "min": 695000}],
+      "modifiers": ["fasterSong"],
       "x": 0
     }
   ]

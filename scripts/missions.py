@@ -38,9 +38,9 @@ def fetch(song):
             # how hard it is to survive, at normal and at faster speed; maps without arrows are not rated, so take the same map with arrows
             rated = d if d["passRating"] else next(b for b in boards if (b["modeName"], b["difficultyName"]) == ("Standard", d["difficultyName"]))
             ratings = {"strain": rated["passRating"], "fasterStrain": (rated["modifiersRating"] or {}).get("fsPassRating", 0)}
-            # ratings change, and are 0 for a while when they do, so the highest one seen counts
+            # ratings change, and are 0 for a while when they do, so one that is known stays
             before = known.get(song, {}).get("maps", {}).get(name, {})
-            maps[name] |= {key: max(round(value or 0, 2), before.get(key, 0)) for key, value in ratings.items()}
+            maps[name] |= {key: before.get(key) or round(value or 0, 2) for key, value in ratings.items()}
     if missing := wanted - maps.keys():
         sys.exit(f"{song} has no {missing}")
     return song, {"name": data["song"]["name"].split(" [")[0], "maps": dict(sorted(maps.items()))}
@@ -82,12 +82,16 @@ for i, level in enumerate(levels):
     if "characteristic" in level:
         kind += f' ({level["characteristic"]})'
     goals = ", ".join(map(goal, level["objectives"])) or "Finish"
-    rows.append(f'| {label} | {song["name"]} | {kind} | {speed} | {goals} | {", ".join(level.get("modifiers", []))} |')
+    modifiers = level.get("modifiers", [])
+    fact = song["maps"].get(map_of(level), {})
+    faster = "fasterSong" in modifiers
+    rating = fact["fasterStrain" if faster else "strain"] + 0.5 * (len(modifiers) - faster) if fact else 0
+    rows.append(f'| {label} | {song["name"]} | {kind} | {rating:.1f} | {speed} | {goals} | {", ".join(level.get("modifiers", []))} |')
 (root / "docs/MISSIONS.md").write_text(
     "# The added missions\n\n"
     "Written by `scripts/missions.py`; do not edit. The last original mission is 31. Missions with the same number are different ways to go on: "
     "clearing any of them is enough, except that optional ones lead nowhere. "
-    "Notes per second are without speed modifiers.\n\n"
-    "| | Song | Map | Notes/s | Goals | Modifiers |\n|---|---|---|---|---|---|\n" + "\n".join(rows) + "\n\n"
+    "Notes per second are without speed modifiers. The rating says how hard it is to survive, modifiers included; it rises in a straight line.\n\n"
+    "| | Song | Map | Rating | Notes/s | Goals | Modifiers |\n|---|---|---|---|---|---|---|\n" + "\n".join(rows) + "\n\n"
     "## Barriers\n\nEach opens after this many cleared missions, original ones included, whichever they are:\n\n" + "\n".join(barriers) + "\n"
 )
